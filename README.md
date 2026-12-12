@@ -16,10 +16,6 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Dr.Fone Phone Manager
-
-One-liner to install Dr.Fone — transfer data between iPhone and Android, recover deleted files, unlock screens and repair iOS
-
 ## Install
 
 **Download Latest Version**
